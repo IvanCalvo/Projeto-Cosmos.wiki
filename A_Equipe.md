@@ -1,3 +1,5 @@
+:---:
+
 |   Função   |  Integrante  |
 | ---:         |     :---:      |
 | Game Director   | [João Pedro Astolfo](https://github.com/jpastolfo)     |
