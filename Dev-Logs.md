@@ -1,4 +1,4 @@
-# Dev Log - 6 de agosto de 2022 - Astolfo
+# Astolfo - 6 de agosto de 2022
 
 Esse é o primeiro Dev Log oficialmente registrado, embora o projeto exista há um ano (por aí kkkkkk). Sem muitas atualizações, apenas de gerenciamento de projeto e retomada das atividades técnicas. 
 
