@@ -5,6 +5,7 @@
 - Ivan
 - Portix
 - Daniel P
+- Cris
 
 ### Atualizações
 
