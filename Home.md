@@ -6,4 +6,4 @@ O jogo, ainda sem nome, com título provisório de Projeto Cosmos é um Space Sh
 
 Essa página será atualizada com constância até o lançamento final do projeto (esperamos, se a graduação permitir!) e detalhes sobre o desenvolvimento podem ser encontrados [aqui](Dev-Logs) e as nossas discussões e organizações internas [aqui](Atualizações-de-Reuniões).
 
-[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://youtu.be/vt5fpE0bzSY)
+![image](https://user-images.githubusercontent.com/73600478/187808150-08fe9897-3b45-4d37-8051-ef9c00a8a3b6.png)
